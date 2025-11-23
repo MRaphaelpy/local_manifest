@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote name="MRaphaelpy" fetch="https://github.com/MRaphaelpy/" />
+
+    <project name="android_device_samsung_dm3q" path="device/samsung/dm3q" remote="MRaphaelpy" revision="lineage-23.0" />
+    
+    <project name="android_device_samsung_sm8550-common" path="device/samsung/sm8550-common" remote="MRaphaelpy" revision="lineage-23.0" />
+
+    <project name="proprietary_vendor_samsung_dm3q" path="vendor/samsung/dm3q" remote="MRaphaelpy" revision="lineage-23.0"/>
+    
+    <project name="proprietary_vendor_samsung_sm8550-common" path="vendor/samsung/sm8550-common" remote="MRaphaelpy" revision="lineage-23.0"/>
+
+    <project name="android_kernel_samsung_sm8550" path="kernel/samsung/sm8550" remote="MRaphaelpy" revision="lineage-23"/>
+    
+    <project name="android_kernel_samsung_sm8550-devicetrees" path="kernel/samsung/sm8550-devicetrees" remote="MRaphaelpy" revision="lineage-b5q"/>
+    
+    <project name="android_kernel_samsung_sm8550-modules" path="kernel/samsung/sm8550-modules" remote="MRaphaelpy" revision="lineage-b5q"/>
+
+    <project name="android_hardware_samsung" path="hardware/samsung" remote="MRaphaelpy" revision="lineage-23.0"/>
+
+</manifest>
